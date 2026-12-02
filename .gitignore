@@ -1,0 +1,11 @@
+/.idea/
+/.vscode/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+
+/vendor/
+/composer.lock
+.DS_Store
+Thumbs.db

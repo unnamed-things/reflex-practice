@@ -1,0 +1,9 @@
+name: Practice
+main: reflex\Reflex
+api: 5.0.0
+version: 1.0.0
+load: POSTWORLD
+description: A simple practice system
+prefix: Practice
+author: xvqrlz
+depend: RankSystem
